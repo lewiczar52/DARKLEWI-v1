@@ -1,0 +1,13 @@
+{
+  "name": "darklewi-bot",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "whatsapp-web.js": "^1.25.0",
+    "axios": "^1.6.0",
+    "moment": "^2.30.1"
+  }
+}
